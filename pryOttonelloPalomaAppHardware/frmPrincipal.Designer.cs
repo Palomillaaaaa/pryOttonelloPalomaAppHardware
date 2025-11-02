@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmPrincipal));
             lblRegistrodeVenta = new Label();
             lblFecha = new Label();
             lblProducto = new Label();
@@ -46,11 +47,11 @@
             // lblRegistrodeVenta
             // 
             lblRegistrodeVenta.AutoSize = true;
-            lblRegistrodeVenta.Font = new Font("Bernard MT Condensed", 20F);
+            lblRegistrodeVenta.Font = new Font("Book Antiqua", 20F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblRegistrodeVenta.Location = new Point(387, 31);
             lblRegistrodeVenta.Margin = new Padding(4, 0, 4, 0);
             lblRegistrodeVenta.Name = "lblRegistrodeVenta";
-            lblRegistrodeVenta.Size = new Size(514, 47);
+            lblRegistrodeVenta.Size = new Size(596, 47);
             lblRegistrodeVenta.TabIndex = 0;
             lblRegistrodeVenta.Text = "Registro de Ventas de Hardware";
             lblRegistrodeVenta.TextAlign = ContentAlignment.TopCenter;
@@ -73,7 +74,7 @@
             lblProducto.Margin = new Padding(4, 0, 4, 0);
             lblProducto.Name = "lblProducto";
             lblProducto.Size = new Size(85, 25);
-            lblProducto.TabIndex = 2;
+            lblProducto.TabIndex = 3;
             lblProducto.Text = "Producto";
             // 
             // lblCantidad
@@ -83,7 +84,7 @@
             lblCantidad.Margin = new Padding(4, 0, 4, 0);
             lblCantidad.Name = "lblCantidad";
             lblCantidad.Size = new Size(83, 25);
-            lblCantidad.TabIndex = 3;
+            lblCantidad.TabIndex = 5;
             lblCantidad.Text = "Cantidad";
             // 
             // lblPrecioUnitario
@@ -93,7 +94,7 @@
             lblPrecioUnitario.Margin = new Padding(4, 0, 4, 0);
             lblPrecioUnitario.Name = "lblPrecioUnitario";
             lblPrecioUnitario.Size = new Size(127, 25);
-            lblPrecioUnitario.TabIndex = 4;
+            lblPrecioUnitario.TabIndex = 7;
             lblPrecioUnitario.Text = "Precio Unitario";
             // 
             // dtpFecha
@@ -102,7 +103,7 @@
             dtpFecha.Margin = new Padding(4, 5, 4, 5);
             dtpFecha.Name = "dtpFecha";
             dtpFecha.Size = new Size(284, 31);
-            dtpFecha.TabIndex = 8;
+            dtpFecha.TabIndex = 2;
             dtpFecha.ValueChanged += dtpFecha_ValueChanged;
             // 
             // btmRegistrar
@@ -111,7 +112,7 @@
             btmRegistrar.Margin = new Padding(4, 5, 4, 5);
             btmRegistrar.Name = "btmRegistrar";
             btmRegistrar.Size = new Size(131, 58);
-            btmRegistrar.TabIndex = 9;
+            btmRegistrar.TabIndex = 11;
             btmRegistrar.Text = "Registrar";
             btmRegistrar.UseVisualStyleBackColor = true;
             btmRegistrar.Click += button1_Click;
@@ -123,7 +124,7 @@
             nudCantidad.Margin = new Padding(4, 5, 4, 5);
             nudCantidad.Name = "nudCantidad";
             nudCantidad.Size = new Size(100, 31);
-            nudCantidad.TabIndex = 10;
+            nudCantidad.TabIndex = 6;
             nudCantidad.ValueChanged += nudCantidad_ValueChanged;
             // 
             // btmCancelar
@@ -132,7 +133,7 @@
             btmCancelar.Margin = new Padding(4, 5, 4, 5);
             btmCancelar.Name = "btmCancelar";
             btmCancelar.Size = new Size(131, 58);
-            btmCancelar.TabIndex = 11;
+            btmCancelar.TabIndex = 10;
             btmCancelar.Text = "Cancelar";
             btmCancelar.UseVisualStyleBackColor = true;
             btmCancelar.Click += btmCancelar_Click;
@@ -145,7 +146,7 @@
             mtbPrecioUnitario.Mask = "99999";
             mtbPrecioUnitario.Name = "mtbPrecioUnitario";
             mtbPrecioUnitario.Size = new Size(98, 31);
-            mtbPrecioUnitario.TabIndex = 12;
+            mtbPrecioUnitario.TabIndex = 8;
             mtbPrecioUnitario.ValidatingType = typeof(int);
             mtbPrecioUnitario.MaskInputRejected += mtbPrecioUnitario_MaskInputRejected;
             // 
@@ -158,7 +159,7 @@
             cmbProducto.Margin = new Padding(4, 5, 4, 5);
             cmbProducto.Name = "cmbProducto";
             cmbProducto.Size = new Size(171, 33);
-            cmbProducto.TabIndex = 13;
+            cmbProducto.TabIndex = 4;
             cmbProducto.SelectedIndexChanged += cmbProducto_TextChanged;
             cmbProducto.TextChanged += cmbProducto_TextChanged;
             // 
@@ -169,7 +170,7 @@
             lblResultados.Location = new Point(440, 482);
             lblResultados.Name = "lblResultados";
             lblResultados.Size = new Size(537, 135);
-            lblResultados.TabIndex = 14;
+            lblResultados.TabIndex = 9;
             lblResultados.Click += lblResultados_Click;
             // 
             // frmPrincipal
@@ -189,6 +190,7 @@
             Controls.Add(lblProducto);
             Controls.Add(lblFecha);
             Controls.Add(lblRegistrodeVenta);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(4, 5, 4, 5);
             Name = "frmPrincipal";
             Text = "frmPrincipal";
